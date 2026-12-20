@@ -1,10 +1,10 @@
 # ClinicalGated: Gait Video Classification of Adult Spinal Deformity with Clinician-Defined Priors
 
-PyTorch code for the manuscript
+PyTorch implementation of the following paper:
 
 > **ClinicalGated: Gait Video Classification of Adult Spinal Deformity as a Potential Functional Adjunct to Spinal Imaging**
 > Kaixu Chen\*, Zihang Xie\*, Weihang You, Tomoyuki Asada, Kousei Miura, Hideki Kadone, Naoya Kikuchi, Yasuhiro Homma, Masashi Yamazaki, Itaru Kitahara, Yoshihiro Kuroda (\* equal contribution)
-> Submitted to *Meta-Radiology*, 2026.
+> Published in *Meta-Radiology*, 4(4), 100249 (2026). [Version of record](https://doi.org/10.1016/j.metrad.2026.100249).
 
 ClinicalGated classifies side-view gait videos of patients with adult spinal deformity (ASD), dropped head syndrome (DHS) and lumbar canal stenosis / hip osteoarthritis (LCS-HipOA). Orthopaedic surgeons marked the body regions they attend to when judging gait; these regions are turned into keypoint-based attention priors, injected into a SlowR50 3D-CNN backbone through a learned channel-wise gate at a single intermediate stage, and supervised through a side head so that the learned attention can be checked against the clinician annotations on unseen patients.
 
@@ -109,14 +109,19 @@ cd tests && pytest -xvs model/
 
 ## Citation
 
-Manuscript under review; the entry will be updated on publication.
+If you use this repository, please cite the published article:
 
 ```bibtex
 @article{chen2026clinicalgated,
   title   = {ClinicalGated: Gait Video Classification of Adult Spinal Deformity as a Potential Functional Adjunct to Spinal Imaging},
   author  = {Chen, Kaixu and Xie, Zihang and You, Weihang and Asada, Tomoyuki and Miura, Kousei and Kadone, Hideki and Kikuchi, Naoya and Homma, Yasuhiro and Yamazaki, Masashi and Kitahara, Itaru and Kuroda, Yoshihiro},
-  journal = {Meta-Radiology (submitted)},
-  year    = {2026}
+  journal = {Meta-Radiology},
+  year    = {2026},
+  volume  = {4},
+  number  = {4},
+  pages   = {100249},
+  doi     = {10.1016/j.metrad.2026.100249},
+  url     = {https://doi.org/10.1016/j.metrad.2026.100249}
 }
 ```
 
